@@ -1,8 +1,8 @@
 {
-  "version": "15.0.0",
-  "versionCode": 15,
-  "changelog": "Liquid glass da SystemUI HyperOS 4 vero: blur 30dp, vetro traslucido #2B/#EB, tile 72dp, notifiche raggio 28dp, Dynamic Island raggio 30dp. Settings 17 analizzato.",
-  "downloadUrl": "https://github.com/Informatibotweb/HyperOS-4-Launcher/releases/download/v15.0.0/HyperOS-4-Launcher-15.0.0-Android.apk",
-  "sizeBytes": 115674874,
-  "sha256": "2a74886fa19597aa950b78468d34184f7291c7593b8a6739f68c32632ecfc753"
+  "version": "16.0.0",
+  "versionCode": 16,
+  "downloadUrl": "https://github.com/Informatibotweb/HyperOS-4-Launcher/releases/download/v16.0.0/HyperOS-4-Launcher-16.0.0-Android.apk",
+  "releaseUrl": "https://github.com/Informatibotweb/HyperOS-4-Launcher/releases/tag/v16.0.0",
+  "sizeMB": 116,
+  "changelog": "Niente glitch cassetto/quick toggle, niente doppia barra info, blocco quick toggle di sistema, schermata di blocco HyperOS 4 nostra con PIN opzionale."
 }
