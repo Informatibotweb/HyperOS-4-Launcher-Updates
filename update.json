@@ -1,8 +1,8 @@
 {
- "version": "19.0.0",
- "versionCode": 19,
- "downloadUrl": "https://github.com/Informatibotweb/HyperOS-4-Launcher/releases/download/v19.0.0/HyperOS-4-Launcher-19.0.0-Android.apk",
- "sizeBytes": 174946583,
- "sha256": "d75d679c059ca5c75d4b70207b3dfaf85405f91d5b18a7ad248f270f185c55f5",
- "changelog": "19.0.0: uguale alle foto zip (gate prova uguaglianza superato su 11 schermate), icone repo hyperos-theme > ROM > installata, fornitore esterno rimosso, QS/shade/lock/volume come foto, 293 file ROM copiati."
+  "version": "20.0.0",
+  "versionCode": 20,
+  "changelog": "Home senza compenetrazioni, widget Meteo ROM, edit senza overlap, volume foto vera, fake lock rimossa (blocco originale, sfondo blocco = launcher).",
+  "apkUrl": "https://github.com/Informatibotweb/HyperOS-4-Launcher/releases/download/v20.0.0/HyperOS-4-Launcher-20.0.0-Android.apk",
+  "sha256": "caa76914ac221292df3712edd8a5804f1e9cdea40b190fed5c14731194abf2ca",
+  "size": 174946671
 }
