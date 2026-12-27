@@ -1,8 +1,8 @@
 {
- "version": "22.0.0",
- "versionCode": 22,
- "downloadUrl": "https://github.com/Informatibotweb/HyperOS-4-Launcher/releases/download/v22.0.0/HyperOS-4-Launcher-22.0.0-Android.apk",
- "sizeBytes": 174954863,
- "sha256": "67d49588c240ae61d236e5a5db0c2729c53fefe610bb0b1b41c3d57b93219ac3",
- "changelog": "22.0.0: crash log/guardie, widget veri sistema e Assistente app, volume vetro smerigliato allegato con pulsanti silenzioso/luminosita sopra, luminosita con tasti volume."
+ "version": "23.0.0",
+ "versionCode": 23,
+ "downloadUrl": "https://github.com/Informatibotweb/HyperOS-4-Launcher/releases/download/v23.0.0/HyperOS-4-Launcher-23.0.0-Android.apk",
+ "sizeBytes": 174967894,
+ "sha256": "17c2a05477c4a5a3e5ada530f6c484cb3de904e6e366989fc9044d906699948e",
+ "changelog": "23.0.0: volume ROM rettangolo 58x172 r18 speaker letterale, Hyper Island ROM h34/84 r30, pulsanti silenzioso/luminosita, widget veri."
 }
