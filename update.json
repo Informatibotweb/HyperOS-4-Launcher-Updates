@@ -1,8 +1,10 @@
 {
-  "version": "20.0.0",
-  "versionCode": 20,
-  "changelog": "Home senza compenetrazioni, widget Meteo ROM, edit senza overlap, volume valori ROM plugin (58x172, #6C7074), fake lock rimossa (blocco originale, sfondo blocco = launcher).",
-  "apkUrl": "https://github.com/Informatibotweb/HyperOS-4-Launcher/releases/download/v20.0.0/HyperOS-4-Launcher-20.0.0-Android.apk",
-  "sha256": "50b26edb02a139294d97160d0724c270dadce66c244bba267e904fcbf7741dec",
-  "size": 174946671
+  "version": "21.0.0",
+  "versionCode": 21,
+  "changelog": "21: island fotocamera, torcia/cronometro/notifiche, orologio pagina1, lettere cassetto grandi, volume ripristinato, edit pulita, QS nostri prioritari.",
+  "apkUrl": "https://github.com/Informatibotweb/HyperOS-4-Launcher/releases/download/v21.0.0/HyperOS-4-Launcher-21.0.0-Android.apk",
+  "sha256": "329f2999447c8b4b852aacccde6ce3448eb69f0b7e43f51cdf819e6d264151ff",
+  "size": 174946671,
+  "versionName": "21.0.0",
+  "url": "https://github.com/Informatibotweb/HyperOS-4-Launcher/releases/download/v21.0.0/HyperOS-4-Launcher-21.0.0-Android.apk"
 }
