@@ -1,11 +1,11 @@
 {
- "version": "66.0.0",
- "versionCode": 66,
- "downloadUrl": "https://github.com/Informatibotweb/HyperOS-4-Launcher/releases/download/v66.0.0/HyperOS-4-Launcher-66.0.0-Android.apk",
- "sizeBytes": 169767263,
- "sha256": "d06230d5a5917729374eea124637b180ef4bbed0b47a5b1badc710f627ce17df",
- "changelog": "66.0.0 Island morph una superficie vsync, preload GPU, app prefetch veloce.",
- "tabletDownloadUrl": "https://github.com/Informatibotweb/HyperOS-4-Launcher/releases/download/v66.0.0/HyperOS-4-Launcher-66.0.0-Tablet.apk",
- "tabletSizeBytes": 169767263,
- "tabletSha256": "d06230d5a5917729374eea124637b180ef4bbed0b47a5b1badc710f627ce17df"
+ "version": "67.0.0",
+ "versionCode": 67,
+ "downloadUrl": "https://github.com/Informatibotweb/HyperOS-4-Launcher/releases/download/v67.0.0/HyperOS-4-Launcher-67.0.0-Android.apk",
+ "sizeBytes": 169767440,
+ "sha256": "20648c6d28d976035633432dfbe33270646e7176da32ea9aa8b055c8b473accd",
+ "changelog": "67.0.0 Island senza spasmi/overshoot, cuore cast repeat ROM HyperOS.",
+ "tabletDownloadUrl": "https://github.com/Informatibotweb/HyperOS-4-Launcher/releases/download/v67.0.0/HyperOS-4-Launcher-67.0.0-Tablet.apk",
+ "tabletSizeBytes": 169767440,
+ "tabletSha256": "20648c6d28d976035633432dfbe33270646e7176da32ea9aa8b055c8b473accd"
 }
