@@ -2,7 +2,7 @@
  "version": "36.0.0",
  "versionCode": 36,
  "downloadUrl": "https://github.com/Informatibotweb/HyperOS-4-Launcher/releases/download/v36.0.0/HyperOS-4-Launcher-36.0.0-Android.apk",
- "sizeBytes": 164506231,
- "sha256": "1e9c8c88cb5f34ccdfb3cf1891af47c5728fcf3e7eb73dab55566db0f0ed5113",
+ "sizeBytes": 164506321,
+ "sha256": "c0dbd6863f6052aaf00cfad120af5000db325f87a1137eb507316fce6db4f19a",
  "changelog": "36.0.0 island solo orologio cliccabile, espansione automatica, niente lampeggio pagina."
 }
