@@ -1,11 +1,11 @@
 {
- "version": "54.0.0",
- "versionCode": 54,
- "downloadUrl": "https://github.com/Informatibotweb/HyperOS-4-Launcher/releases/download/v54.0.0/HyperOS-4-Launcher-54.0.0-Android.apk",
+ "version": "55.0.0",
+ "versionCode": 55,
+ "downloadUrl": "https://github.com/Informatibotweb/HyperOS-4-Launcher/releases/download/v55.0.0/HyperOS-4-Launcher-55.0.0-Android.apk",
  "sizeBytes": 169500370,
- "sha256": "02e6c238daa743354b5180945174cab9e97776eb3b33ca7dc150d0c92616edbf",
- "changelog": "54.0.0 solo Dynamic Island app esterne, notifiche status nascoste da attiva, tornano da inattiva.",
- "tabletDownloadUrl": "https://github.com/Informatibotweb/HyperOS-4-Launcher/releases/download/v54.0.0/HyperOS-4-Launcher-54.0.0-Tablet.apk",
+ "sha256": "515d4a246149dbb996386b564ebc08c894e1da81424f136bdf8c201878cc8964",
+ "changelog": "55.0.0 maschere nere rimosse, solo Dynamic Island centrata cliccabile, pagina HyperOS realistica 4.0.1.0 dati veri.",
+ "tabletDownloadUrl": "https://github.com/Informatibotweb/HyperOS-4-Launcher/releases/download/v55.0.0/HyperOS-4-Launcher-55.0.0-Tablet.apk",
  "tabletSizeBytes": 169500370,
- "tabletSha256": "02e6c238daa743354b5180945174cab9e97776eb3b33ca7dc150d0c92616edbf"
+ "tabletSha256": "515d4a246149dbb996386b564ebc08c894e1da81424f136bdf8c201878cc8964"
 }
