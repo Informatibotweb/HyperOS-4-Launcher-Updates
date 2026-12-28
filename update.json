@@ -1,8 +1,8 @@
 {
- "version": "27.0.0",
- "versionCode": 27,
- "downloadUrl": "https://github.com/Informatibotweb/HyperOS-4-Launcher/releases/download/v27.0.0/HyperOS-4-Launcher-27.0.0-Android.apk",
- "sizeBytes": 239154825,
- "sha256": "9002ed5bb99c5bfa28774d104dcd2b703e69228e79766c52089527139f733628",
- "changelog": "27.0.0: pagina App HyperOS in Personalizzazione, stato/compatibilita, Bussola Calcolatrice Scanner ROM incorporati, altre via canale Telegram MIUI_APK, Galleria/FM non installabili dichiarate."
+ "version": "28.0.0",
+ "versionCode": 28,
+ "downloadUrl": "https://github.com/Informatibotweb/HyperOS-4-Launcher/releases/download/v28.0.0/HyperOS-4-Launcher-28.0.0-Android.apk",
+ "sizeBytes": 239236822,
+ "sha256": "2eaa418398a4d983677deabb0b701790d73ac4ecaadd9150cebd182e7987cbf8",
+ "changelog": "28.0.0 island non coperta, edit senza compenetrazioni, update HyperOS 4, app testate/catalogo Telegram."
 }
