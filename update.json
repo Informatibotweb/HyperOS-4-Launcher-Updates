@@ -1,11 +1,11 @@
 {
- "version": "89.0.0",
- "versionCode": 89,
- "downloadUrl": "https://github.com/Informatibotweb/HyperOS-4-Launcher/releases/download/v89.0.0/HyperOS-4-Launcher-89.0.0-Android.apk",
+ "version": "90.0.0",
+ "versionCode": 90,
+ "downloadUrl": "https://github.com/Informatibotweb/HyperOS-4-Launcher/releases/download/v90.0.0/HyperOS-4-Launcher-90.0.0-Android.apk",
  "sizeBytes": 170324390,
- "sha256": "b9936560a86dd447f58b2ecede2e29de967278f6078627dc9fbcea9e68fa7c6e",
- "changelog": "89.0.0 Popup Timer token ROM Note17 veri, ricerca dialer CN.",
- "tabletDownloadUrl": "https://github.com/Informatibotweb/HyperOS-4-Launcher/releases/download/v89.0.0/HyperOS-4-Launcher-89.0.0-Tablet.apk",
+ "sha256": "0236937dd9d1b09349d731a3f3969e3c645d41813db920c63db8ddd52679f0ce",
+ "changelog": "90.0.0 Orologio Home foto: data centrata sopra, ora grande bianca MiClock Thin Note 17.",
+ "tabletDownloadUrl": "https://github.com/Informatibotweb/HyperOS-4-Launcher/releases/download/v90.0.0/HyperOS-4-Launcher-90.0.0-Tablet.apk",
  "tabletSizeBytes": 170324390,
- "tabletSha256": "b9936560a86dd447f58b2ecede2e29de967278f6078627dc9fbcea9e68fa7c6e"
+ "tabletSha256": "0236937dd9d1b09349d731a3f3969e3c645d41813db920c63db8ddd52679f0ce"
 }
