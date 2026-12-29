@@ -1,11 +1,11 @@
 {
- "version": "77.0.0",
- "versionCode": 77,
- "downloadUrl": "https://github.com/Informatibotweb/HyperOS-4-Launcher/releases/download/v77.0.0/HyperOS-4-Launcher-77.0.0-Android.apk",
+ "version": "78.0.0",
+ "versionCode": 78,
+ "downloadUrl": "https://github.com/Informatibotweb/HyperOS-4-Launcher/releases/download/v78.0.0/HyperOS-4-Launcher-78.0.0-Android.apk",
  "sizeBytes": 170026872,
- "sha256": "0f64ff0451dccaf628a8dc8ce645cf33cb6b6b81751a2e27217e8a44c7b12a9f",
- "changelog": "77.0.0 Telefono dock senza contenitore; tablet pillola chiara traslucida centrata con molte icone.",
- "tabletDownloadUrl": "https://github.com/Informatibotweb/HyperOS-4-Launcher/releases/download/v77.0.0/HyperOS-4-Launcher-77.0.0-Tablet.apk",
+ "sha256": "71d2dfc5f7c7ca6fedb04e4ac0e4104577707574adcf12298fbe9182174823a6",
+ "changelog": "78.0.0 Tablet dock rettangolo radius 24dp icone nitide alpha piena.",
+ "tabletDownloadUrl": "https://github.com/Informatibotweb/HyperOS-4-Launcher/releases/download/v78.0.0/HyperOS-4-Launcher-78.0.0-Tablet.apk",
  "tabletSizeBytes": 170026872,
- "tabletSha256": "0f64ff0451dccaf628a8dc8ce645cf33cb6b6b81751a2e27217e8a44c7b12a9f"
+ "tabletSha256": "71d2dfc5f7c7ca6fedb04e4ac0e4104577707574adcf12298fbe9182174823a6"
 }
