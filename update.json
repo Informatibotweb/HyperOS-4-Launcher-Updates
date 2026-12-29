@@ -1,11 +1,11 @@
 {
- "version": "88.0.0",
- "versionCode": 88,
- "downloadUrl": "https://github.com/Informatibotweb/HyperOS-4-Launcher/releases/download/v88.0.0/HyperOS-4-Launcher-88.0.0-Android.apk",
- "sizeBytes": 170320205,
- "sha256": "c887db0645e0ab6ecf7ff8b31a0becd916894086ce7a3d8e5713f661abfc9283",
- "changelog": "88.0.0 Indietro cartella/menu/edit/cassetto vero, long-press camera popup Timer/Cronometro island interna.",
- "tabletDownloadUrl": "https://github.com/Informatibotweb/HyperOS-4-Launcher/releases/download/v88.0.0/HyperOS-4-Launcher-88.0.0-Tablet.apk",
- "tabletSizeBytes": 170320205,
- "tabletSha256": "c887db0645e0ab6ecf7ff8b31a0becd916894086ce7a3d8e5713f661abfc9283"
+ "version": "89.0.0",
+ "versionCode": 89,
+ "downloadUrl": "https://github.com/Informatibotweb/HyperOS-4-Launcher/releases/download/v89.0.0/HyperOS-4-Launcher-89.0.0-Android.apk",
+ "sizeBytes": 170324390,
+ "sha256": "b9936560a86dd447f58b2ecede2e29de967278f6078627dc9fbcea9e68fa7c6e",
+ "changelog": "89.0.0 Popup Timer token ROM Note17 veri, ricerca dialer CN.",
+ "tabletDownloadUrl": "https://github.com/Informatibotweb/HyperOS-4-Launcher/releases/download/v89.0.0/HyperOS-4-Launcher-89.0.0-Tablet.apk",
+ "tabletSizeBytes": 170324390,
+ "tabletSha256": "b9936560a86dd447f58b2ecede2e29de967278f6078627dc9fbcea9e68fa7c6e"
 }
