@@ -1,11 +1,11 @@
 {
- "version": "92.0.0",
- "versionCode": 92,
- "downloadUrl": "https://github.com/Informatibotweb/HyperOS-4-Launcher/releases/download/v92.0.0/HyperOS-4-Launcher-92.0.0-Android.apk",
+ "version": "93.0.0",
+ "versionCode": 93,
+ "downloadUrl": "https://github.com/Informatibotweb/HyperOS-4-Launcher/releases/download/v93.0.0/HyperOS-4-Launcher-93.0.0-Android.apk",
  "sizeBytes": 170328486,
- "sha256": "1e57eb91d0a0f90238d1afb05122692a8e78d9761f95db0faabee29ea9cbcbff",
- "changelog": "92.0.0 Orologio Home corto e cicciotto come foto, Gaming pulsanti HyperOS veri + batteria SystemUI ROM a livello reale.",
- "tabletDownloadUrl": "https://github.com/Informatibotweb/HyperOS-4-Launcher/releases/download/v92.0.0/HyperOS-4-Launcher-92.0.0-Tablet.apk",
+ "sha256": "0ca049f5c512da9ba0329ef02105f90cf62dd148c3c39a37cace294cfe520352",
+ "changelog": "93.0.0 Orologio dritto X1 Y0.90 grossezza mantenuta, Gaming niente avatar rosso/overlap/batteria dock, Musica vera, DND+island off in Gaming.",
+ "tabletDownloadUrl": "https://github.com/Informatibotweb/HyperOS-4-Launcher/releases/download/v93.0.0/HyperOS-4-Launcher-93.0.0-Tablet.apk",
  "tabletSizeBytes": 170328486,
- "tabletSha256": "1e57eb91d0a0f90238d1afb05122692a8e78d9761f95db0faabee29ea9cbcbff"
+ "tabletSha256": "0ca049f5c512da9ba0329ef02105f90cf62dd148c3c39a37cace294cfe520352"
 }
