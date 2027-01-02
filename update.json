@@ -1,11 +1,11 @@
 {
- "version": "99.0.0",
- "versionCode": 99,
- "downloadUrl": "https://github.com/Informatibotweb/HyperOS-4-Launcher/releases/download/v99.0.0/HyperOS-4-Launcher-99.0.0-Android.apk",
+ "version": "100.0.0",
+ "versionCode": 100,
+ "downloadUrl": "https://github.com/Informatibotweb/HyperOS-4-Launcher/releases/download/v100.0.0/HyperOS-4-Launcher-100.0.0-Android.apk",
  "sizeBytes": 173274274,
- "sha256": "0192db0beadaa31ee65cec3b4c405d1baa776c20ead7a54dedad5cf6ae8c1751",
- "changelog": "99.0.0 fix inferenza XiaoAI modello pronto, AI leggera/cache, meteo backoff/log versione reale, audit wakeup.",
- "tabletDownloadUrl": "https://github.com/Informatibotweb/HyperOS-4-Launcher/releases/download/v99.0.0/HyperOS-4-Launcher-99.0.0-Tablet.apk",
+ "sha256": "69c423e011c663e42ac723136a796c01b43864b4a9ca5d9027e5eaba9c34f754",
+ "changelog": "100.0.0 meteo icona coerente pioggia/notte, AI Qwen 0.5B Q4_0 veloce leggera, batteria tick ridotti.",
+ "tabletDownloadUrl": "https://github.com/Informatibotweb/HyperOS-4-Launcher/releases/download/v100.0.0/HyperOS-4-Launcher-100.0.0-Tablet.apk",
  "tabletSizeBytes": 173274274,
- "tabletSha256": "0192db0beadaa31ee65cec3b4c405d1baa776c20ead7a54dedad5cf6ae8c1751"
+ "tabletSha256": "69c423e011c663e42ac723136a796c01b43864b4a9ca5d9027e5eaba9c34f754"
 }
